@@ -1,0 +1,12 @@
+/Data/*
+!/Data/.gitkeep
+*.exe
+*.log
+*.zip
+*.csv
+*.tmp
+*.png
+*.jpg
+/.release/
+/session/
+/.vs/
